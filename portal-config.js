@@ -6,6 +6,7 @@ window.PORTAL_CONFIG = Object.freeze({
   BUCKET: 'bases-tecnico',
   FILES: Object.freeze({
     'sla_pme_4h.html': 'atual/sla_pme_4h.xlsx',
-    'estudo_codigos_cluster.html': 'atual/estudo codigo.xlsx'
+    'estudo_codigos_cluster.html': 'atual/estudo codigo.xlsx',
+    'tecnico_certificado.html': 'atual/tecnico_certificado.xlsx'
   })
 });
